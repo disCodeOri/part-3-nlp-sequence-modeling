@@ -1,0 +1,22 @@
+# Dataset (not to be uploaded per assignment instructions)
+customer_support_text_classification.csv
+
+# Generator script
+generate_notebook.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+env/
+.env/

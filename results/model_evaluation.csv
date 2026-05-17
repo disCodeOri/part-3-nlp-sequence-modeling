@@ -1,0 +1,4 @@
+Model,Accuracy
+Logistic Regression (TF-IDF),1.0
+Naive Bayes (TF-IDF),1.0
+LSTM (Sequences),0.35

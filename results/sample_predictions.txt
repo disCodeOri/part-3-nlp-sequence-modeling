@@ -1,0 +1,32 @@
+Sample Predictions (LSTM Model)
+============================================================
+
+Text: satisfied plan would recommend others
+True: positive | Predicted: neutral | WRONG
+
+Text: subscription working well happy service
+True: positive | Predicted: neutral | WRONG
+
+Text: want understand warranty terms product ticket number
+True: neutral | Predicted: neutral | CORRECT
+
+Text: want understand warranty terms product
+True: neutral | Predicted: neutral | CORRECT
+
+Text: unhappy account worked since last week
+True: negative | Predicted: neutral | WRONG
+
+Text: refund process fast convenient
+True: positive | Predicted: neutral | WRONG
+
+Text: product quality bad regret purchasing
+True: negative | Predicted: neutral | WRONG
+
+Text: refund still pending experience frustrating
+True: negative | Predicted: neutral | WRONG
+
+Text: someone explain difference plans
+True: neutral | Predicted: neutral | CORRECT
+
+Text: share status subscription request please respond soon possible
+True: neutral | Predicted: neutral | CORRECT
